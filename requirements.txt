@@ -54,3 +54,5 @@ tavily-python
 wikipedia
 tinyfish
 exa_py
+langchain-brightdata
+fastapi[standard]
